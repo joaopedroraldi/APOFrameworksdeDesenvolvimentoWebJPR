@@ -30,3 +30,7 @@
     # Assim ninguém consegue abrir arquivos internos como o composer.json ou os logs.
     RewriteRule ^ index.php [L]
 </IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
